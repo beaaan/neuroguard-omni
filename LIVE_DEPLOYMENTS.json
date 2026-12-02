@@ -1,0 +1,47 @@
+{
+  "network": {
+    "originChain": {
+      "name": "Base Sepolia",
+      "chainId": 84532,
+      "rpcUrl": "https://sepolia.base.org",
+      "explorerUrl": "https://sepolia.basescan.org",
+      "callbackProxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+      "lReactFaucetBridge": "0x2afaFD298b23b62760711756088F75B7409f5967",
+      "blockTimeMs": 200
+    },
+    "reactiveChain": {
+      "name": "Reactive Lasna Omni",
+      "chainId": 5318007,
+      "rpcUrl": "https://lasna-rpc.rnk.dev/",
+      "explorerUrl": "https://lasna.reactscan.net",
+      "systemContract": "0x8888888888888888888888888888888888888888",
+      "blockTimeMs": 1000
+    },
+    "optionalDestinationChain": {
+      "name": "Unichain Sepolia",
+      "chainId": 1301,
+      "rpcUrl": "https://sepolia.unichain.org",
+      "callbackProxy": "0x775c9B990ADe401060B78D0e98684eEf8d2466C1"
+    }
+  },
+  "deploymentStatus": "pending_testnet_faucet",
+  "contracts": {
+    "basePoolOracle": null,
+    "neuroGuardReactive": null,
+    "sentinelVault": null
+  },
+  "transactions": {
+    "originShockTx": null,
+    "reactiveInferenceTx": null,
+    "destinationCallbackTx": null
+  },
+  "foundryVerification": {
+    "compiler": "solc 0.8.29 (optimizer=200)",
+    "reactiveLibOmni": "https://github.com/Reactive-Network/reactive-lib-omni",
+    "testsPassed": 7,
+    "testsTotal": 7,
+    "pureNeuralInferenceGas": 80801,
+    "vaultRebalanceGas": 25370,
+    "parityVectorsMatched": "10/10 (0 ULP)"
+  }
+}

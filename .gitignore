@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# Secrets, wallets & private env files (NEVER commit)
+.env
+.env.*
+!.env.example
+.wallets/
+*.key
+*.pem
+*secret*
+*private*
+
+# Internal handoff & demo video artifacts (kept local / uploaded directly)
+HANDOFF.md
+artifacts/
+*.mp4
+*.webm
+playwright-report/
+test-results/
+
+# Python & OS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db

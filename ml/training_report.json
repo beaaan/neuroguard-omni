@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0-quantized-int256",
+  "trained_at_utc": "2026-12-02T11:04:49Z",
+  "dataset": {
+    "symbol": "ETHUSDT",
+    "source": "Binance Futures 1h OHLCV (live)",
+    "total_bars": 5000,
+    "train_samples": 3150,
+    "val_samples": 689,
+    "test_samples": 939,
+    "embargo_hours": 72,
+    "horizon_hours": 6
+  },
+  "architecture": "Quantized Fixed-Point MLP (6 -> 12 ReLU -> 3, SCALE=1e6)",
+  "metrics_oos": {
+    "fp32_accuracy": 0.4899,
+    "int256_accuracy": 0.4899,
+    "fp32_int256_agreement": 1.0,
+    "fp32_macro_f1": 0.4396,
+    "int256_macro_f1": 0.4396,
+    "naive_baseline_accuracy": 0.4579,
+    "naive_baseline_macro_f1": 0.2094,
+    "cascade_protection_recall_ge_caution": 0.6871
+  },
+  "training_seconds": 34.13
+}
